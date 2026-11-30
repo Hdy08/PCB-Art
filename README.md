@@ -1,3 +1,12 @@
+## [**DeepSeek-Pass**](DeepSeek-Pass) 2026-12-01
+
+### [工程](DeepSeek-Pass/DeepSeek-Pass_2026-12-01.epro2) [Gerber](DeepSeek-Pass/DeepSeek-Pass_2026-12-01.zip)
+
+<div>
+<img src="DeepSeek-Pass/f-preview.png" width="28.8%" alt="DeepSeek-Pass" />
+<img src="DeepSeek-Pass/b-preview.png" width="28.8%" alt="DeepSeek-Pass" />
+</div>
+
 ## [**Fischl**](Fischl) 2026-11-20
 
 ### [工程](Fischl/Fischl_2026-11-20.epro2) [Gerber](Fischl/Fischl_2026-11-20.zip)
