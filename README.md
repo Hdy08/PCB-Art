@@ -1,3 +1,12 @@
+## [**Claude-Pass**](Claude-Pass) 2026-12-04
+
+### [Epro2](Claude-Pass/Claude-Pass_2026-12-04.epro2) [Gerber](Claude-Pass/Claude-Pass_2026-12-04.zip)
+
+<div>
+<img src="Claude-Pass/f-preview.png" width="24%" alt="Claude-Pass" />
+<img src="Claude-Pass/b-preview.png" width="24%" alt="Claude-Pass" />
+</div>
+
 ## [**GPT-Pass**](GPT-Pass) 2026-12-03
 
 ### [Epro2](GPT-Pass/GPT-Pass_2026-12-03.epro2) [Gerber](GPT-Pass/GPT-Pass_2026-12-03.zip)
